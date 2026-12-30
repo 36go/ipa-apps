@@ -18,17 +18,18 @@
       ]
     },
     {
-      "name": "SCInsta",
+      "name": "Regram",
       "bundleIdentifier": "com.burbn.instagram",
-      "developerName": "SoCuul",
-      "localizedDescription": "Instagram 327.1.6 with SCInsta v0.4.0-dev",
+      "developerName": "Regram",
+      "localizedDescription": "Instagram 351.0.1 with Regram 1.0-b10",
       "iconURL": "https://github.com/fluidicon.png",
       "versions": [
         {
-          "version": "327.1.6",
-          "date": "2026-12-15",
-          "downloadURL": "https://github.com/36go/ipa-apps/releases/download/V1/SCInsta-327.1.6-v0.4.0-dev.ipa",
-          "size": 269031617
+          "version": "351.0.1",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/36go/ipa-apps/releases/download/V1/Regram_1.0-b10_351.0.1.ipa",
+          "size": 174015099,
+          "minOSVersion": "15.1"
         }
       ]
     }
