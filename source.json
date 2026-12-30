@@ -1,0 +1,37 @@
+{
+  "name": "My Source",
+  "identifier": "com.myname.mysource",
+  "apps": [
+    {
+      "name": "Telegraph",
+      "bundleIdentifier": "ph.telegra.Telegraph",
+      "developerName": "Telegram",
+      "localizedDescription": "Telegram 10.12",
+      "iconURL": "https://github.com/fluidicon.png",
+      "versions": [
+        {
+          "version": "10.12",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/36go/ipa-apps/releases/download/v1/ph.telegra.Telegraph_10.12.ipa",
+          "size": 73568501
+        }
+      ]
+    },
+    {
+      "name": "SCInsta",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "SoCuul",
+      "localizedDescription": "Instagram 327.1.6 with SCInsta v0.4.0-dev",
+      "iconURL": "https://github.com/fluidicon.png",
+      "versions": [
+        {
+          "version": "327.1.6",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/36go/ipa-apps/releases/download/v1/SCInsta-327.1.6-v0.4.0-dev.ipa",
+          "size": 269031617
+        }
+      ]
+    }
+  ],
+  "news": []
+}
